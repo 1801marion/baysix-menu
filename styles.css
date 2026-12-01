@@ -303,9 +303,18 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .feature--tacos { background: #1f92fb; /* matches the blue baked into the lettering export */ }
 .feature--tacos .hero-dish { color: var(--wild); }
 .feature--tacos .feature__photo { aspect-ratio: 652 / 852; min-height: 0; overflow: visible; }
-.feature__taco-art { width: min(430px, 100%); display: flex; flex-direction: column; align-items: center; }
-.feature__taco { position: relative; z-index: 1; width: 83%; margin-top: 4%; }
-.feature__taco-type { position: relative; width: 72%; margin-top: -5%; }
+.feature__taco-art { position: relative; width: min(430px, 100%); aspect-ratio: 430 / 439; }
+.feature__taco { width: 100%; }
+/* Illustrated title overlaps the bottom of the photo (Figma: 76,231 inside the 430px art) */
+.taco-type { position: absolute; left: 17.67%; top: 52.62%; width: 71.73%; aspect-ratio: 308.44 / 208.13; }
+
+/* Layered artwork rebuilt from Figma layers (transparent cutout + multiply shadows) */
+.layered { position: relative; width: 100%; }
+.layered .layer, .taco-type .layer { position: absolute; max-width: none; }
+.layer--multiply { mix-blend-mode: multiply; }
+.layer--overlay { mix-blend-mode: overlay; }
+.layer--crop { overflow: hidden; }
+.layer--crop img { position: absolute; max-width: none; }
 
 /* ==========================================================================
    Coffee price list
@@ -450,8 +459,9 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .pkp__bg { position: absolute; left: -9.4%; top: -1.6%; width: 118.8%; height: 103.1%; max-width: none; pointer-events: none; }
 .pkp > *:not(.pkp__bg) { position: relative; }
 .pkp__plate { display: flex; flex-direction: column; align-items: center; gap: 16px; }
-.pkp__plate .pills { color: var(--bored); }
-.pkp__plate img { width: 100%; max-width: 465px; }
+.pkp__plate .pills { color: var(--bored); position: relative; z-index: 1; }
+.pkp__plate .layered { max-width: 435px; }
+.pkp__plate--right .layered { max-width: 446px; }
 .pkp__center { display: flex; flex-direction: column; align-items: center; gap: 32px; text-align: center; }
 .pkp__title {
   font-family: var(--font-heavy); font-weight: 900; text-transform: uppercase;
@@ -476,7 +486,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
   display: flex; flex-direction: column; align-items: center; gap: 32px;
   color: var(--buzzkill);
 }
-.sinuglaw__content .media-free { width: 262px; filter: drop-shadow(0 18px 18px rgba(96, 84, 52, 0.35)); }
+.sinuglaw__content .media-free { width: 244px; }
 .sinuglaw .hero-dish__title { font-size: 40px; }
 
 /* ==========================================================================
@@ -624,8 +634,8 @@ main { max-width: var(--page-max); margin: 0 auto; }
   .pkp__plate { gap: 0; }
   .pkp__plate--left { grid-area: left; justify-self: end; width: 333px; align-items: flex-end; }
   .pkp__plate--right { grid-area: right; justify-self: start; width: 341px; align-items: flex-start; }
-  .pkp__plate--left img { width: 339px; max-width: none; }
-  .pkp__plate--right img { width: 356px; max-width: none; }
+  .pkp__plate--left .layered { width: 333px; max-width: none; }
+  .pkp__plate--right .layered { width: 341px; max-width: none; }
   .pkp__plate .pills { flex-direction: column; margin-top: -40px; gap: 0; }
   .pkp__plate--left .pills { align-items: flex-end; }
   .pkp__plate--right .pills { align-items: flex-start; padding-left: 12px; }

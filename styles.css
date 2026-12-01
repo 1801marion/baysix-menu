@@ -244,7 +244,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
    Feature split (Breakfast / Burgers / Tacos)
    ========================================================================== */
 .feature {
-  display: grid; grid-template-columns: 1fr 1fr;
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   width: calc(100% - 2 * var(--gutter)); max-width: 1304px; margin: 0 auto;
 }
 .feature__panel {
@@ -252,7 +252,11 @@ main { max-width: var(--page-max); margin: 0 auto; }
   gap: 56px; padding-bottom: 56px;
 }
 .feature__photo { position: relative; min-height: 100%; overflow: hidden; }
-.feature__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature__photo > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.feature__photo:has(.sticker) { overflow: visible; z-index: 1; }
+.feature__crop { position: absolute; inset: 0; overflow: hidden; }
+.feature__crop img { position: absolute; max-width: none; }
+.sticker { position: absolute; max-width: none; height: auto; transform: translate(-50%, -50%) rotate(var(--r, 0deg)); pointer-events: none; }
 
 .feature__body {
   display: flex; flex-direction: column; align-items: center; gap: 32px;
@@ -283,7 +287,6 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .feature--burgers { background: var(--hyper); }
 .feature--burgers .hero-dish { color: var(--bored); }
 .feature--burgers .feature__photo { order: -1; aspect-ratio: 646 / 852; min-height: 0; overflow: visible; }
-.feature--burgers .feature__photo img { left: 0; top: -4.03%; width: 104.95%; height: 104.05%; object-fit: fill; }
 .feature--burgers .feature__body { gap: 40px; }
 .feature__title-img { width: 274px; }
 .feature--burgers .feature__plate { width: min(362px, 100%); }
@@ -292,8 +295,9 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .feature--tacos { background: var(--optimistic); }
 .feature--tacos .hero-dish { color: var(--wild); }
 .feature--tacos .feature__photo { aspect-ratio: 652 / 852; min-height: 0; overflow: visible; }
-.feature--tacos .feature__photo img { left: -10.58%; top: -7.39%; width: 110.58%; height: 107.39%; object-fit: fill; }
-.feature__taco { width: min(441px, 100%); margin: -24px auto 0; }
+.feature__taco-art { width: min(430px, 100%); display: flex; flex-direction: column; align-items: center; }
+.feature__taco { width: 100%; }
+.feature__taco-type { position: relative; width: 72%; margin-top: -17%; }
 
 /* ==========================================================================
    Coffee price list
@@ -369,18 +373,19 @@ main { max-width: var(--page-max); margin: 0 auto; }
   padding: 16px 20px; font-family: var(--font-heavy); font-weight: 500; font-size: 16px; line-height: 1.2;
 }
 .served-with__line { flex: 1; min-width: 24px; border-top: 1px solid var(--hyper); }
-.served-with__combo { width: 320px; flex: none; }
+.served-with__combo { position: relative; width: 320px; flex: none; }
+.served-with__plus { position: absolute; left: 50%; top: 50%; width: 14.3%; transform: translate(-50%, -50%); }
 
 /* Taco Chooseday band */
 .promo {
   width: calc(100% - 2 * var(--gutter)); max-width: 1304px; margin: 0 auto;
   background: var(--optimistic); color: var(--wild);
   display: flex; align-items: center; gap: 20px;
-  padding: 56px;
+  padding: 0 56px 0 28px;
   min-height: 396px;
 }
-.promo__media { flex: 0 1 742px; margin: -94px 0 -86px; }
-.promo__media img { width: 100%; }
+.promo__media { flex: 0 1 779px; container-type: inline-size; align-self: flex-start; }
+.promo__media img { width: 100%; margin: -5.78cqw 0 -7.96cqw; }
 .promo__copy { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
 .promo__title {
   font-family: var(--font-heavy); font-weight: 900; text-transform: uppercase;
@@ -394,10 +399,11 @@ main { max-width: var(--page-max); margin: 0 auto; }
 /* Lasagna feature */
 .pasta-feature {
   width: calc(100% - 2 * var(--gutter)); max-width: 1304px; margin: 0 auto;
-  display: grid; grid-template-columns: 400fr 452fr 452fr;
+  display: grid; grid-template-columns: minmax(0, 400fr) minmax(0, 452fr) minmax(0, 452fr);
 }
 .pasta-feature__aside { position: relative; z-index: 1; }
-.pasta-feature__dark { background: #1d2118; aspect-ratio: 1; position: relative; }
+.pasta-feature__dark { background: #1d2118; aspect-ratio: 1; position: relative; overflow: hidden; }
+.pasta-feature__arrow { position: absolute; left: 73.25%; top: 74.5%; width: 65.8%; height: auto; max-width: none; transform: scaleX(-1); pointer-events: none; }
 .pasta-feature__closeup { position: absolute; left: 15%; top: 15%; width: 125%; max-width: none; pointer-events: none; }
 .pasta-feature__panel {
   background: var(--hyper); color: var(--bored);
@@ -462,14 +468,14 @@ main { max-width: var(--page-max); margin: 0 auto; }
   display: flex; flex-direction: column; align-items: center; gap: 32px;
   color: var(--buzzkill);
 }
-.sinuglaw__content .media-free { width: 278px; }
+.sinuglaw__content .media-free { width: 262px; filter: drop-shadow(0 18px 18px rgba(96, 84, 52, 0.35)); }
 .sinuglaw .hero-dish__title { font-size: 40px; }
 
 /* ==========================================================================
    Responsive
    ========================================================================== */
 @media (max-width: 1100px) {
-  .pasta-feature { grid-template-columns: 1fr 1fr; }
+  .pasta-feature { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .pasta-feature__aside { display: none; }
   .burger-extras { justify-content: center; }
   .served-with { flex: 1 1 100%; justify-content: center; }
@@ -480,15 +486,15 @@ main { max-width: var(--page-max); margin: 0 auto; }
   .gallery, .split { grid-template-columns: 1fr; }
   .gallery { gap: 64px; }
   .split { gap: 48px; }
-  .feature, .pasta-feature { grid-template-columns: 1fr; }
+  .feature, .pasta-feature { grid-template-columns: minmax(0, 1fr); }
   .feature__photo, .pasta-feature__photo { min-height: 0; }
   .feature--burgers .feature__photo { order: 0; }
   .feature--breakfast .feature__photo { aspect-ratio: 4 / 5; }
   .pasta-feature__photo { aspect-ratio: 4 / 5; }
   .feature__panel { padding-bottom: 48px; gap: 40px !important; }
 
-  .promo { flex-direction: column; padding: 32px 16px 40px; min-height: 0; }
-  .promo__media { margin: 0; flex: none; width: 100%; }
+  .promo { flex-direction: column; padding: 0 16px 40px; min-height: 0; }
+  .promo__media { flex: none; width: 100%; align-self: center; }
 
   .pkp { grid-template-columns: 1fr; padding: 56px 16px; gap: 40px; }
   .pkp__center { order: -1; }

@@ -25,9 +25,18 @@
   toggle.addEventListener('click', openMenu);
   closeBtn.addEventListener('click', () => closeMenu());
 
-  // Close after choosing a section; the browser then scrolls to the anchor.
+  // Close first (unlocking page scroll), then jump to the chosen section.
   overlay.querySelectorAll('a').forEach((a) => {
-    a.addEventListener('click', () => closeMenu({ restoreFocus: false }));
+    a.addEventListener('click', (e) => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      closeMenu({ restoreFocus: false });
+      requestAnimationFrame(() => {
+        target.scrollIntoView({ behavior: 'instant', block: 'start' });
+        history.replaceState(null, '', a.getAttribute('href'));
+      });
+    });
   });
 
   document.addEventListener('keydown', (e) => {

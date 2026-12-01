@@ -304,7 +304,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .feature--tacos .hero-dish { color: var(--wild); }
 .feature--tacos .feature__photo { aspect-ratio: 652 / 852; min-height: 0; overflow: visible; }
 .feature__taco-art { width: min(430px, 100%); display: flex; flex-direction: column; align-items: center; }
-.feature__taco { width: 83%; margin-top: 4%; }
+.feature__taco { position: relative; z-index: 1; width: 83%; margin-top: 4%; }
 .feature__taco-type { position: relative; width: 72%; margin-top: -17%; }
 
 /* ==========================================================================

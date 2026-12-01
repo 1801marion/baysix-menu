@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baysix — Menu</title>
+  <meta name="description" content="The Baysix menu: breakfast, coffee, greens, appetizers, burgers, tacos, pasta, noodles and mains.">
+  <meta name="theme-color" content="#ea0017">
+  <link rel="icon" href="assets/svg/icon-b-red.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Francois+One&family=Libre+Franklin:wght@400;500;900&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#breakfast">Skip to menu</a>
+
+  <!-- Hero -->
+  <header class="hero" id="top">
+    <h1 class="hero__logo"><img src="assets/svg/logo-baysix.svg" alt="Baysix" width="1360" height="476"></h1>
+    <img class="hero__badge" src="assets/svg/menu-badge.svg" alt="Menu" width="184" height="114">
+  </header>
+
+  <!-- Navbar -->
+  <nav class="nav" aria-label="Menu sections">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Back to top"><img src="assets/svg/logo-baysix.svg" alt="" width="1360" height="476"></a>
+      <ul class="nav__links">
+        <li><a href="#breakfast">Breakfast</a></li>
+        <li><a href="#coffee">Coffee</a></li>
+        <li><a href="#greens">Greens</a></li>
+        <li><a href="#appetizers">Appetizers</a></li>
+        <li><a href="#burgers">Burgers</a></li>
+        <li><a href="#tacos">Tacos</a></li>
+        <li><a href="#pasta">Pasta</a></li>
+        <li><a href="#noodles">Noodles</a></li>
+        <li><a href="#mains">Mains</a></li>
+      </ul>
+      <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu-overlay">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M4 9h24M4 16h24M4 23h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <div class="menu-overlay" id="menu-overlay" role="dialog" aria-modal="true" aria-label="Menu sections" hidden>
+    <div class="menu-overlay__bar">
+      <a class="nav__brand" href="#top" aria-label="Back to top"><img src="assets/svg/logo-baysix.svg" alt="" width="1360" height="476"></a>
+      <button class="menu-overlay__close" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M7 7l18 18M25 7L7 25" stroke="currentColor" stroke-width="2.5" stroke-linecap="square"/></svg>
+      </button>
+    </div>
+    <ul class="menu-overlay__list">
+      <li><a href="#breakfast">Breakfast</a></li>
+      <li><a href="#coffee">Coffee</a></li>
+      <li><a href="#greens">Greens</a></li>
+      <li><a href="#appetizers">Appetizers</a></li>
+      <li><a href="#burgers">Burgers</a></li>
+      <li><a href="#tacos">Tacos</a></li>
+      <li><a href="#pasta">Pasta</a></li>
+      <li><a href="#noodles">Noodles</a></li>
+      <li><a href="#mains">Mains</a></li>
+    </ul>
+  </div>
+
+  <main id="main">
+    <div class="spacer"></div>
+
+    <!-- BREAKFAST -->
+    <section class="feature feature--breakfast" id="breakfast" aria-labelledby="h-breakfast">
+      <div class="feature__panel">
+        <h2 class="tag tag--dark" id="h-breakfast">Breakfast</h2>
+        <div class="feature__body">
+          <article class="hero-dish">
+            <h3 class="hero-dish__title">Chicken<br>&amp; Waffles</h3>
+            <div class="hero-dish__info">
+              <span class="price"><b>P</b>648</span>
+              <div class="pills"><span class="pill">3 ROLLS</span><span class="pill">SERVES 1-2</span><span class="pill">100 KCAL</span></div>
+              <p class="hero-dish__desc">Crispy buttermilk fried chicken and waffles with gravy, honey, and cinnamon butter.</p>
+            </div>
+          </article>
+          <img class="feature__plate" src="assets/img/chicken-waffles-plate.png" alt="Chicken and waffles plate with gravy, honey and cinnamon butter" width="916" height="791">
+        </div>
+      </div>
+      <div class="feature__photo">
+        <img src="assets/img/chicken-waffles-hero.jpg" alt="Fried chicken being dipped in gravy beside waffles" width="1067" height="1600">
+      </div>
+    </section>
+
+    <div class="spacer"></div>
+
+    <!-- COFFEE -->
+    <section class="coffee" id="coffee" aria-labelledby="h-coffee">
+      <div class="sec-head"><h2 class="tag" id="h-coffee">Coffee</h2></div>
+      <table class="coffee__table">
+        <thead>
+          <tr><th scope="col"><span class="visually-hidden">Drink</span></th><th scope="col">HOT</th><th scope="col">ICED</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="coffee__item"><p class="coffee__name">Americano</p><p class="coffee__desc">Water + Espresso</p></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>138</span><br><span class="pill">5 KCAL</span></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>148</span><br><span class="pill">5 KCAL</span></td>
+          </tr>
+          <tr>
+            <td class="coffee__item"><p class="coffee__name">Cappuccino</p><p class="coffee__desc">Espresso + Milk + Foam</p></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>158</span><br><span class="pill">93 KCAL</span></td>
+            <td class="coffee__cell"><span class="visually-hidden">Not available iced</span></td>
+          </tr>
+          <tr>
+            <td class="coffee__item"><p class="coffee__name">Vanilla Latte</p><p class="coffee__desc">Espresso + Milk</p></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>178</span><br><span class="pill">144 KCAL</span></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>188</span><br><span class="pill">169 KCAL</span></td>
+          </tr>
+          <tr>
+            <td class="coffee__item"><p class="coffee__name">Caramel Latte</p><p class="coffee__desc">Espresso + Milk + Caramel Syrup</p></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>178</span><br><span class="pill">142 KCAL</span></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>188</span><br><span class="pill">167 KCAL</span></td>
+          </tr>
+          <tr>
+            <td class="coffee__item"><p class="coffee__name">Spanish Latte</p><p class="coffee__desc">Espresso + Milk + Condensada</p></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>178</span><br><span class="pill">191 KCAL</span></td>
+            <td class="coffee__cell"><span class="price"><b>P</b>188</span><br><span class="pill">216 KCAL</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- GREENS -->
+    <section class="menu-sec" id="greens" aria-labelledby="h-greens">
+      <div class="sec-head"><h2 class="tag" id="h-greens">Greens</h2></div>
+      <ul class="gallery">
+        <li>
+          <div class="media"><img src="assets/img/shrimp-mango-salad.png" alt="Shrimp mango salad" width="780" height="720" loading="lazy"></div>
+          <article class="dish">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Shrimp Mango Salad</h3><span class="price"><b>P</b>388</span></div>
+              <div class="dish__meta">
+                <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">664 KCAL</span></div>
+                <div class="icons"><img src="assets/img/icon-shrimp.png" alt="Contains shrimp" width="23" height="23"><img src="assets/svg/icon-b-red.svg" alt="" width="18" height="23"></div>
+              </div>
+            </div>
+            <p class="dish__desc">Shrimp and ripe mango with lettuce, arugula, and cucumber, drizzled with our homemade vinaigrette, topped with crispy lumpia strips.</p>
+          </article>
+        </li>
+        <li>
+          <div class="media"><img src="assets/img/caesar-salad.png" alt="Caesar salad" width="780" height="720" loading="lazy"></div>
+          <article class="dish dish--wide">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Ceasar Salad</h3><span class="price"><b>P</b>388</span></div>
+              <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">396 KCAL</span></div></div>
+            </div>
+            <p class="dish__desc">Crisp romaine lettuce with bacon, parmesan and croutons tossed in our homemade creamy Caesar dressing.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- APPETIZERS -->
+    <section class="menu-sec menu-sec--g60" id="appetizers" aria-labelledby="h-appetizers">
+      <div class="sec-head"><h2 class="tag" id="h-appetizers">Appetizers</h2></div>
+      <ul class="gallery">
+        <li>
+          <div class="media"><img src="assets/img/poutine.png" alt="Poutine ng Ina Mo" width="780" height="720" loading="lazy"></div>
+          <article class="dish dish--wide">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Poutine ng Ina Mo</h3><span class="price"><b>P</b>388</span></div>
+              <div class="dish__meta">
+                <div class="pills"><span class="pill">SERVES 2-3</span><span class="pill">537 KCAL</span></div>
+                <div class="icons"><img src="assets/svg/icon-b-red.svg" alt="" width="18" height="23"></div>
+              </div>
+            </div>
+            <p class="dish__desc">Homemade crispy fries topped with rich gravy and melted mozzarella cheese. Waring: Addictive.</p>
+          </article>
+        </li>
+        <li>
+          <div class="media"><img src="assets/img/salmon-tartare.png" alt="Spicy salmon tartare with fried bread pockets" width="780" height="720" loading="lazy"></div>
+          <article class="dish dish--wide">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Spicy Salmon Tartare</h3><span class="price"><b>P</b>428</span></div>
+              <div class="dish__meta">
+                <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">527 KCAL</span></div>
+                <div class="icons"><img src="assets/img/icon-chili.png" alt="Spicy" width="23" height="23"></div>
+              </div>
+            </div>
+            <p class="dish__desc">Fresh salmon tartare with a spicy kick served with crispy fried “bread” pockets. The ‘sosy’ merienda we all deserve.</p>
+          </article>
+        </li>
+        <li>
+          <div class="media"><img src="assets/img/lumpiang-gulay.png" alt="Lumpiang gulay with dipping vinegar" width="780" height="720" loading="lazy"></div>
+          <article class="dish dish--wide">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Lumpiang Gulay</h3><span class="price"><b>P</b>388</span></div>
+              <div class="dish__meta"><div class="pills"><span class="pill">3 ROLLS</span><span class="pill">SERVES 2-3</span><span class="pill">537 KCAL</span></div></div>
+            </div>
+            <p class="dish__desc">Secret mix of veggies, wrapped and fried to a crisp. Served with our homemade suka.</p>
+          </article>
+        </li>
+        <li>
+          <div class="media"><img src="assets/img/gorengan-sultan.png" alt="Gorengan Sultan fritters" width="780" height="720" loading="lazy"></div>
+          <article class="dish dish--wide">
+            <div class="dish__top">
+              <div class="dish__head"><h3 class="dish__name">Gorengan Sultan</h3><span class="price"><b>P</b>388</span></div>
+              <div class="dish__meta">
+                <div class="pills"><span class="pill">3 ROLLS</span><span class="pill">SERVES 2-3</span><span class="pill">710 KCAL</span></div>
+                <div class="icons"><img src="assets/img/icon-shrimp.png" alt="Contains shrimp" width="23" height="23"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+              </div>
+            </div>
+            <p class="dish__desc">Indonesian-style crispy fritters filled with chopped shrimp, creamy dressing, and fish roe.</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- BURGERS -->
+    <section id="burgers" aria-labelledby="h-burgers">
+      <div class="feature feature--burgers">
+        <div class="feature__panel">
+          <h2 class="tag tag--dark" id="h-burgers">Burgers</h2>
+          <div class="feature__body">
+            <article class="hero-dish">
+              <h3><img class="feature__title-img" src="assets/img/big-b-title.png" alt="Big B Burger — beef + bacon, 50/50" width="549" height="342"></h3>
+              <div class="hero-dish__info">
+                <span class="price price--sm"><b>P</b>588</span>
+                <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1829 KCAL</span></div>
+                <p class="hero-dish__desc hero-dish__desc--sm">The “OG” 50/50 patty with our signature “Awesomesauce”, grilled tomato, and lettuce with cheese, in brioche buns.</p>
+              </div>
+              <div class="icons"><img src="assets/svg/icon-b-cream.svg" alt="" width="18" height="23"></div>
+            </article>
+            <img class="feature__plate" src="assets/img/big-b-plate.png" alt="Big B Burger with fries and dipping sauce" width="724" height="480" loading="lazy">
+          </div>
+        </div>
+        <div class="feature__photo">
+          <img src="assets/img/big-b-hero.png" alt="Hand holding the Big B Burger" width="1356" height="1773" loading="lazy">
+        </div>
+      </div>
+
+      <div class="menu-sec menu-sec--top" style="gap:60px">
+        <ul class="gallery">
+          <li>
+            <div class="media"><img src="assets/img/baysix-burger.png" alt="Baysix Burger with fries" width="780" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Baysix Burger</h3><span class="price"><b>P</b>588</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1619 KCAL</span></div>
+                  <div class="icons"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Smashed Oklahoma-style double pure beef patties topped with American cheese and special sauce in brioche buns.</p>
+            </article>
+          </li>
+          <li>
+            <div class="media"><img src="assets/img/hot-chick-sammich.png" alt="Hot Chick Sammich with fries" width="780" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Hot Chick Sammich</h3><span class="price"><b>P</b>588</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1678 KCAL</span></div>
+                  <div class="icons"><img src="assets/img/icon-chili.png" alt="Spicy" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Crispy buttermilk fried chicken with spicy kick sauce, lettuce, and pickled onion, in brioche buns.</p>
+            </article>
+          </li>
+        </ul>
+
+        <div class="burger-extras">
+          <div class="alacarte">
+            <div class="alacarte__row">
+              <div class="alacarte__head"><strong>A La Carte</strong><span class="price"><b>P</b>548</span></div>
+              <p>Just the Burger / Sandwich</p>
+            </div>
+            <div class="alacarte__row">
+              <div class="alacarte__head"><strong>Poutine Upgrade</strong><span class="price"><span class="plus">+</span><b>P</b>200</span></div>
+              <p>Regular Fries to Poutine ng Ina Mo</p>
+            </div>
+          </div>
+          <div class="served-with">
+            <div class="served-with__note">
+              <div class="served-with__inner">
+                <div class="served-with__eyes" aria-hidden="true"><img src="assets/svg/eye-1.svg" alt="" width="26" height="20"><img src="assets/svg/eye-2.svg" alt="" width="26" height="20"></div>
+                <p class="served-with__text">All Burgers &amp; Sandwiches are served with French Fries and Pandan Iced Tea.</p>
+              </div>
+            </div>
+            <div class="served-with__line" aria-hidden="true"></div>
+            <img class="served-with__combo" src="assets/img/fries-and-tea.png" alt="French fries plus Pandan Iced Tea" width="640" height="320" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TACOS -->
+    <section id="tacos" aria-labelledby="h-tacos">
+      <div class="feature feature--tacos">
+        <div class="feature__panel">
+          <h2 class="tag tag--dark" id="h-tacos">Tacos</h2>
+          <div class="feature__body">
+            <article class="hero-dish">
+              <h3 class="visually-hidden">Honey Shrimp Taco</h3>
+              <img class="feature__taco" src="assets/img/honey-shrimp-taco.png" alt="Honey Shrimp Taco — sweet savory, core memory" width="882" height="1320" loading="lazy">
+              <div class="hero-dish__info">
+                <span class="price price--sm"><b>P</b>388</span>
+                <div class="pills"><span class="pill">3 PCS</span><span class="pill">SERVES 1-2</span><span class="pill">719 KCAL</span></div>
+                <p class="hero-dish__desc hero-dish__desc--sm">Crispy shrimp soft tacos with honey glaze, fried water spinach, and grilled pineapple.</p>
+              </div>
+              <div class="icons"><img src="assets/img/icon-shrimp.png" alt="Contains shrimp" width="23" height="23"><span class="icon-b--wild" aria-hidden="true"></span></div>
+            </article>
+          </div>
+        </div>
+        <div class="feature__photo">
+          <img src="assets/img/taco-hero.png" alt="Person biting into a honey shrimp taco" width="1442" height="1830" loading="lazy">
+        </div>
+      </div>
+
+      <div class="menu-sec menu-sec--top" style="gap:120px; padding-bottom:200px">
+        <ul class="gallery">
+          <li>
+            <div class="media"><img src="assets/img/chicken-kebab-taco.png" alt="Chicken kebab taco" width="911" height="753" style="--w:116.8%" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Chicken Kebab Taco</h3><span class="price"><b>P</b>388</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">3 PCS</span><span class="pill">SERVES 1-2</span><span class="pill">1389 KCAL</span></div>
+                  <div class="icons"><img src="assets/img/icon-chili.png" alt="Spicy" width="23" height="23"><img src="assets/svg/icon-b-red.svg" alt="" width="18" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Filipino-style soft taco with grilled pork, onions, chili, and creamy tangy dressing.</p>
+            </article>
+          </li>
+          <li>
+            <div class="media"><img src="assets/img/dinakdakan-taco.png" alt="Dinakdakan taco with fries" width="811" height="740" style="--w:104%" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Dinakdakan Taco</h3><span class="price"><b>P</b>388</span></div>
+                <div class="dish__meta"><div class="pills"><span class="pill">3 PCS</span><span class="pill">SERVES 1-2</span><span class="pill">834 KCAL</span></div></div>
+              </div>
+              <p class="dish__desc">Grilled chicken kebab soft tacos with fries, pickles, and toum.</p>
+            </article>
+          </li>
+        </ul>
+
+        <aside class="promo" aria-labelledby="h-chooseday">
+          <div class="promo__media"><img src="assets/img/taco-chooseday.png" alt="Three plates of tacos" width="1558" height="1006" loading="lazy"></div>
+          <div class="promo__copy">
+            <h3 class="promo__title" id="h-chooseday">Taco<br>Chooseday</h3>
+            <div class="promo__prices">
+              <span class="pill"><s><span class="visually-hidden">Was </span>P 1164</s></span>
+              <span class="pill"><span class="visually-hidden">Now </span>P 999</span>
+            </div>
+            <p class="promo__text"><strong>Save ₱165</strong> for 3 orders of Tacos!<br>1 Order = 3 pcs of the same flavor</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PASTA -->
+    <section id="pasta" aria-labelledby="h-pasta">
+      <div class="pasta-feature">
+        <div class="pasta-feature__aside">
+          <div class="pasta-feature__dark">
+            <img class="pasta-feature__closeup" src="assets/img/lasagna-closeup.png" alt="" width="1000" height="892" loading="lazy">
+          </div>
+        </div>
+        <div class="pasta-feature__panel">
+          <h2 class="tag tag--dark" id="h-pasta">Pasta</h2>
+          <article class="hero-dish">
+            <h3 class="hero-dish__title" style="font-size:clamp(36px,3.4vw,48px)">Lasagna<br>Roll Up</h3>
+            <div class="hero-dish__info">
+              <span class="price price--sm"><b>P</b>788</span>
+              <div class="pills"><span class="pill">3 ROLLS</span><span class="pill">SERVES 2-3</span><span class="pill">1394 KCAL</span></div>
+              <p class="hero-dish__desc hero-dish__desc--sm">Lasagna sheets rolled around a rich surprise filling, drenched in a hearty meat sauce.</p>
+            </div>
+            <div class="icons"><img src="assets/svg/icon-b-cream.svg" alt="" width="18" height="23"></div>
+          </article>
+          <img class="feature__plate" src="assets/img/lasagna-plate.png" alt="Lasagna roll up topped with basil" width="675" height="604" loading="lazy">
+        </div>
+        <div class="pasta-feature__photo">
+          <img src="assets/img/lasagna-hero.jpg" alt="Close-up of lasagna roll up with meat sauce and parmesan" width="904" height="1500" loading="lazy">
+        </div>
+      </div>
+
+      <div class="menu-sec menu-sec--top">
+        <ul class="gallery" style="row-gap:60px">
+          <li>
+            <div class="media"><img src="assets/img/salmon-truffle-pasta.png" alt="Salmon with truffle cream sauce" width="780" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Salmon with Truffle<br>Cream Sauce</h3><span class="price"><b>P</b>388</span></div>
+                <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1162 KCAL</span></div></div>
+              </div>
+              <p class="dish__desc">Spaghetti tossed in creamy truffle, mushroom sauce with tender salmon slices.</p>
+            </article>
+          </li>
+          <li>
+            <div class="media"><img src="assets/img/pesto-pasta.png" alt="Pesto pasta with grilled chicken" width="780" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Pesto Pasta<br>with Grilled Chicken</h3><span class="price"><b>P</b>688</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1217 KCAL</span></div>
+                  <div class="icons"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Spaghetti in pesto made with basil, garlic, olive oil, parmesan. Served with grilled chicken.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- NOODLES -->
+    <section id="noodles" aria-labelledby="h-noodles">
+      <div class="menu-sec" style="gap:80px">
+        <div class="sec-head"><h2 class="tag" id="h-noodles">Noodles</h2></div>
+        <div class="split">
+          <div><div class="media"><img src="assets/img/laksa.png" alt="Laksa noodle soup" width="876" height="720" style="--w:112.3%" loading="lazy"></div></div>
+          <div style="gap:40px">
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Laksa</h3><span class="price"><b>P</b>488</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">917 KCAL</span></div>
+                  <div class="icons"><img src="assets/img/icon-chili.png" alt="Spicy" width="23" height="23"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Aromatic noodle soup in creamy coconut broth with shrimp, lobster claw, soft-boiled egg, and crab sticks.</p>
+            </article>
+            <div class="spice">
+              <p class="spice__label">Adjust heat level to your liking:</p>
+              <div class="spice__levels">
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""></span><span>MILD</span></span>
+                <span class="spice__sep" aria-hidden="true">/</span>
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""></span><span>SPICY</span></span>
+                <span class="spice__sep" aria-hidden="true">/</span>
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""></span><span>EXTRA SPICY</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pad Kra Pao band -->
+      <div class="pkp">
+        <img class="pkp__bg" src="assets/svg/pad-kra-pao-bg.svg" alt="" aria-hidden="true" loading="lazy">
+        <div class="pkp__plate">
+          <img src="assets/img/pad-kra-pao-rice.png" alt="Pad Kra Pao with basmati rice and fried egg" width="885" height="705" loading="lazy">
+          <div class="pills"><span class="pill">BASMATI RICE</span><span class="pill">100 KCAL</span></div>
+        </div>
+        <div class="pkp__center">
+          <div>
+            <h3 class="pkp__title">Pad<br>Kra Pao</h3>
+            <p class="pkp__thai" lang="th">ผัดกะเพรา</p>
+          </div>
+          <p class="pkp__desc">Thai street-style stir fried minced pork with basil, chilies, and savory sauce.</p>
+          <div class="icons"><img src="assets/img/icon-chili.png" alt="Spicy" width="23" height="23"><img src="assets/svg/icon-b-cream.svg" alt="" width="18" height="23"></div>
+        </div>
+        <div class="pkp__plate">
+          <img src="assets/img/pad-kra-pao-noodles.png" alt="Pad Kra Pao with egg noodles and fried egg" width="931" height="713" loading="lazy">
+          <div class="pills"><span class="pill">EGG NOODLES</span><span class="pill">100 KCAL</span></div>
+        </div>
+      </div>
+
+      <div class="menu-sec menu-sec--top">
+        <div class="split">
+          <div>
+            <div class="media"><img src="assets/img/pad-kra-pao-solo.png" alt="Pad Kra Pao with egg noodles on a square plate" width="1498" height="1549" style="--w:192%" loading="lazy"></div>
+            <div class="media"><img src="assets/img/pad-kra-pao-combo.png" alt="Pad Kra Pao combo sides: gorengan, lumpia and pandan iced tea" width="1180" height="998" style="--w:151%" loading="lazy"></div>
+          </div>
+          <div style="gap:64px">
+            <div class="options">
+              <article class="dish dish--wide">
+                <div class="dish__top">
+                  <div class="dish__head"><h3 class="dish__name">Pad Kra Pao (Solo)</h3><span class="price"><b>P</b>388</span></div>
+                  <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">906 KCAL</span></div></div>
+                </div>
+              </article>
+              <article class="dish dish--wide">
+                <div class="dish__top">
+                  <div class="dish__head"><h3 class="dish__name">Pad Kra Pao (Sharing)</h3><span class="price"><b>P</b>388</span></div>
+                  <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1812 KCAL</span></div></div>
+                </div>
+                <p class="dish__desc">Double the serving. Best for big groups or extra-extra large appetites.</p>
+              </article>
+              <article class="dish dish--wide">
+                <div class="dish__top">
+                  <div class="dish__head"><h3 class="dish__name">Pad Kra Pao (Combo)</h3><span class="price"><b>P</b>388</span></div>
+                  <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">1434 KCAL</span></div></div>
+                </div>
+                <p class="dish__desc">Solo Pad Kra Pao (Basmati Rice or Noodles)<br>+ 1 PC Gorengan Sultan<br>+ 1 PC Lumpiang Gulay<br>+ 1 Pandan Iced Tea</p>
+              </article>
+            </div>
+            <div class="spice">
+              <p class="spice__label">Adjust heat level to your liking:</p>
+              <div class="spice__levels">
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""></span><span>MILD</span></span>
+                <span class="spice__sep" aria-hidden="true">/</span>
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""></span><span>SPICY</span></span>
+                <span class="spice__sep" aria-hidden="true">/</span>
+                <span class="spice__level"><span><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""><img src="assets/img/icon-chili.png" alt=""></span><span>EXTRA SPICY</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAINS -->
+    <section id="mains" aria-labelledby="h-mains">
+      <div class="menu-sec" style="padding-bottom:100px">
+        <div class="sec-head"><h2 class="tag" id="h-mains">Mains</h2></div>
+        <ul class="gallery">
+          <li>
+            <div class="media"><img src="assets/img/tikka-masala.png" alt="Chicken tikka masala with basmati rice" width="781" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Tikka Masala</h3><span class="price"><b>P</b>488</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">868 KCAL</span></div>
+                  <div class="icons"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Chicken fillet simmered in a rich and creamy spiced tomato curry sauce. topped with cilantro and yogurt sauce. Served with basmati rice.</p>
+            </article>
+          </li>
+          <li>
+            <div class="media"><img src="assets/img/thai-chicken-curry.png" alt="Thai chicken curry with basmati rice" width="780" height="720" loading="lazy"></div>
+            <article class="dish dish--wide">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Thai Chicken Curry</h3><span class="price"><b>P</b>488</span></div>
+                <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">967 KCAL</span></div></div>
+              </div>
+              <p class="dish__desc">Chicken fillet, and veggies stewed in fragrant Thai curry with coconut milk and spices topped with cilantro. Served with basmati rice.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+
+      <div class="sinuglaw">
+        <div class="sinuglaw__content">
+          <img class="media-free" src="assets/img/sinuglaw-bowl.png" alt="Sinuglaw in a white bowl" width="556" height="457" loading="lazy">
+          <article class="hero-dish" style="width:100%">
+            <h3 class="hero-dish__title">Sinuglaw</h3>
+            <div class="hero-dish__info">
+              <span class="price price--sm"><b>P</b>488</span>
+              <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">919 KCAL</span></div>
+              <p class="hero-dish__desc hero-dish__desc--sm">Filipino-style surf ‘n turf. Grilled pork with fresh salmon ceviche tossed in a tangy vinegar marinade with chilis. Rice not included.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="menu-sec menu-sec--top">
+        <ul class="gallery">
+          <li>
+            <div class="media"><img src="assets/img/kimchi-rice.png" alt="Fried chicken with kimchi fried rice and fried egg" width="780" height="720" loading="lazy"></div>
+            <article class="dish">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Fried Chicken in Kimchi Rice</h3><span class="price"><b>P</b>488</span></div>
+                <div class="dish__meta">
+                  <div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">664 KCAL</span></div>
+                  <div class="icons"><img src="assets/svg/icon-asterisk.svg" alt="" width="23" height="23"></div>
+                </div>
+              </div>
+              <p class="dish__desc">Crispy breaded fried chicken served with flavorful basmati kimchi fried rice, fried egg and sauce on the side.</p>
+            </article>
+          </li>
+          <li>
+            <div class="media"><img src="assets/img/beef-kebab.png" alt="Beef kebab with basmati rice, grilled tomato and yogurt sauce" width="784" height="720" style="--w:100.5%" loading="lazy"></div>
+            <article class="dish dish--wide">
+              <div class="dish__top">
+                <div class="dish__head"><h3 class="dish__name">Beef Kebab</h3><span class="price"><b>P</b>488</span></div>
+                <div class="dish__meta"><div class="pills"><span class="pill">SERVES 1-2</span><span class="pill">396 KCAL</span></div></div>
+              </div>
+              <p class="dish__desc">Middle Eastern grilled beef kebabs with grilled tomato, pickled onion and yogurt sauce on the side. Served with basmati rice and butter.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>

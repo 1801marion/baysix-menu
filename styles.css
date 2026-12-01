@@ -438,6 +438,13 @@ main { max-width: var(--page-max); margin: 0 auto; }
 }
 .split > * { display: flex; flex-direction: column; align-items: center; gap: 24px; min-width: 0; }
 
+/* Pad Kra Pao options: the two photos together match the height of the list beside them */
+.split--options { align-items: stretch; }
+.split--options > .split__art { contain: size; justify-content: center; gap: 16px; min-height: 0; }
+.split__art img { flex: 1 1 0; min-height: 0; width: 100%; height: 100%; object-fit: contain; }
+.split__solo { flex-grow: 0.774 !important; }
+.split__combo { flex-grow: 0.678 !important; }
+
 /* Spice levels */
 .spice { width: min(390px, 100%); display: flex; flex-direction: column; gap: 16px; }
 .spice__label { font-size: 14px; line-height: 1.2; letter-spacing: 0.02em; color: var(--buzzkill); }
@@ -646,7 +653,8 @@ main { max-width: var(--page-max); margin: 0 auto; }
 
   /* Pad Kra Pao options */
   #noodles > .menu-sec--top { padding: 80px 0 100px; }
-  #noodles > .menu-sec--top .split > :first-child { gap: 24px !important; }
+  .split--options > .split__art { contain: none; gap: 16px !important; }
+  .split__art img { flex: none; height: auto; }
   #noodles > .menu-sec--top .split > :last-child { gap: 64px !important; margin-top: 40px; }
 
   /* Sinuglaw: portrait crop, copy over the lime area */

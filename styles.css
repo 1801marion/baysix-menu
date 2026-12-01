@@ -300,7 +300,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .feature--burgers .feature__plate { width: min(362px, 100%); }
 
 /* Tacos */
-.feature--tacos { background: linear-gradient(120deg, #1e91f2, #1f92fb); }
+.feature--tacos { background: #1f92fb; /* matches the blue baked into the lettering export */ }
 .feature--tacos .hero-dish { color: var(--wild); }
 .feature--tacos .feature__photo { aspect-ratio: 652 / 852; min-height: 0; overflow: visible; }
 .feature__taco-art { width: min(430px, 100%); display: flex; flex-direction: column; align-items: center; }

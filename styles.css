@@ -606,7 +606,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
   .burger-extras { flex-direction: column; padding: 0 16px; row-gap: 0; }
   .alacarte { width: 100%; max-width: none; border: 1px solid var(--hyper); border-bottom: 0; height: 135px; justify-content: center; }
   .served-with { flex-direction: column; gap: 0; width: 100%; }
-  .served-with__note { border: 0; padding: 0; width: 100%; }
+  .served-with__note { border: 0; padding: 0; width: 100%; height: auto; }
   .served-with__inner { width: 100%; }
   .served-with__text { flex: 1; width: auto; font-size: 16px; }
   .served-with__chevron { display: block; width: 32px; height: 32px; margin: 6px 0; transform: rotate(135deg) scaleY(-1); }

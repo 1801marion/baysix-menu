@@ -366,7 +366,8 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .alacarte {
   width: 246px; flex: none;
   border: 1px solid var(--hyper); border-right: 0;
-  padding: 24px; display: flex; flex-direction: column; gap: 21px;
+  height: 135px; /* Figma: 246x135, shares its right edge with the note box */
+  padding: 22px 24px; display: flex; flex-direction: column; justify-content: center; gap: 21px;
 }
 .alacarte__row { display: flex; flex-direction: column; gap: 6px; }
 .alacarte__head {
@@ -381,7 +382,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .alacarte p { font-weight: 500; font-size: 12px; line-height: 1; letter-spacing: 0.01em; }
 
 .served-with { flex: 1; display: flex; align-items: center; min-width: 0; }
-.served-with__note { border: 1px solid var(--hyper); padding: 22px; flex: none; }
+.served-with__note { border: 1px solid var(--hyper); padding: 22px; flex: none; height: 135px; display: flex; align-items: center; }
 .served-with__inner { display: flex; align-items: stretch; }
 .served-with__eyes {
   width: 90px; flex: none; background: var(--optimistic);

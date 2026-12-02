@@ -478,7 +478,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
   font-family: var(--font-heavy); font-weight: 900; text-transform: uppercase;
   font-size: clamp(48px, 5vw, 72px); line-height: 0.9; letter-spacing: -0.03em;
 }
-.pkp__thai { color: var(--wild); font-size: 32px; line-height: 1.2; margin-top: 12px; }
+.pkp__thai { display: block; width: auto; height: 40px; margin: 12px auto 0; }
 .pkp__desc { font-size: 18px; line-height: 1.3; }
 .pkp__center .icons { justify-content: center; }
 
@@ -651,7 +651,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
   .pkp__plate--right .pills { align-items: flex-start; padding-left: 12px; }
   .pkp__center { grid-area: center; order: 0; gap: 32px; padding: 0 16px; }
   .pkp__title { font-size: 56px; letter-spacing: -0.04em; }
-  .pkp__thai { font-size: 40px; line-height: 1; margin-top: 13px; }
+  .pkp__thai { height: 44px; margin-top: 13px; }
   .pkp__desc { font-size: 20px; line-height: 1.2; font-weight: 500; letter-spacing: 0.02em; max-width: 320px; }
 
   /* Pad Kra Pao options */

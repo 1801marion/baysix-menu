@@ -179,12 +179,24 @@ main { max-width: var(--page-max); margin: 0 auto; }
 }
 .price b { font-weight: 400; letter-spacing: -0.05em; }
 
+/* Baseline rule: a red line sitting on the text baseline of the item name,
+   running the full width of its row (dish heads, coffee rows, a la carte rows).
+   The line is an inline-block on the name's last line, so it always lands on the
+   baseline; the row clips it to its own width and keeps it behind the text. */
+.ruled { clip-path: inset(-40px 0); }
+.ruled__text::after {
+  content: ""; display: inline-block; position: relative; z-index: -1;
+  width: 400vw; height: 0; margin: 0 -200vw;
+  border-bottom: 1px solid var(--hyper);
+  vertical-align: baseline;
+}
+
 /* Pills */
 .pills { display: flex; flex-wrap: wrap; }
 .pill {
   display: inline-flex; gap: 4px; align-items: center; justify-content: center;
   border: 1px solid currentColor; border-radius: 65px;
-  padding: 6px 8px;
+  padding: 5px 8px;
   font-family: var(--font-body); font-weight: 700; font-size: 12px; line-height: normal;
   letter-spacing: 0.02em; white-space: nowrap;
 }
@@ -223,12 +235,8 @@ main { max-width: var(--page-max); margin: 0 auto; }
 
 .dish__head {
   position: relative;
-  display: flex; align-items: flex-end; justify-content: space-between; gap: 16px;
-  padding-bottom: 7px;
-}
-.dish__head::after {
-  content: ""; position: absolute; left: 0; right: 0; bottom: 10px;
-  border-top: 1px solid var(--hyper);
+  display: flex; align-items: last baseline; justify-content: space-between; gap: 16px;
+  padding: 4px 0 8px;
 }
 .dish__name {
   font-family: var(--font-heavy); font-weight: 900;
@@ -279,7 +287,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .hero-dish .price { font-size: 32px; }
 .hero-dish .price--sm { font-size: 24px; }
 .hero-dish .pills { justify-content: center; }
-.hero-dish .pill { padding: 7px 8px; }
+.hero-dish .pill { padding: 6px 8px; }
 .hero-dish__desc { font-size: 20px; line-height: 1.2; letter-spacing: 0.02em; }
 .hero-dish__desc--sm { font-size: 16px; }
 
@@ -324,28 +332,23 @@ main { max-width: var(--page-max); margin: 0 auto; }
   width: min(480px, calc(100% - 2 * var(--gutter)));
   margin: 80px auto 0;
   border-collapse: collapse;
+  clip-path: inset(-40px 0);
 }
 .coffee__table th {
   font-family: var(--font-body); font-weight: 700; font-size: 14px; letter-spacing: 0.02em;
   color: var(--ink); text-align: center; padding: 0 0 16px; width: 108px;
 }
 .coffee__table th:first-child { width: auto; }
-.coffee__table td { vertical-align: top; padding: 0 0 40px; }
+.coffee__table td { vertical-align: baseline; padding: 0 0 40px; }
 .coffee__table tr:last-child td { padding-bottom: 0; }
-.coffee__item { position: relative; }
-.coffee__item::before {
-  /* full-row red rule under the drink name */
-  content: ""; position: absolute; left: 0; top: 17px; width: min(480px, calc(100vw - 2 * var(--gutter)));
-  border-top: 1px solid var(--hyper); pointer-events: none;
-}
 .coffee__name {
   font-family: var(--font-heavy); font-weight: 900; font-size: 24px; line-height: 0.75;
-  letter-spacing: -0.02em; color: var(--ink); padding-top: 2px;
+  letter-spacing: -0.02em; color: var(--ink);
 }
 .coffee__desc { margin-top: 11px; font-weight: 500; font-size: 16px; line-height: 1.2; letter-spacing: 0.02em; color: var(--ink); }
 .coffee__cell { text-align: center; color: var(--hyper); }
 .coffee__cell .price { font-size: 24px; letter-spacing: -0.02em; line-height: 0.8; }
-.coffee__cell .pill { margin-top: 8px; padding: 4px 6px; }
+.coffee__cell .pill { margin-top: 8px; padding: 3px 6px; }
 
 /* ==========================================================================
    Generic menu section
@@ -368,9 +371,9 @@ main { max-width: var(--page-max); margin: 0 auto; }
 .alacarte__row { display: flex; flex-direction: column; gap: 6px; }
 .alacarte__head {
   position: relative;
-  display: flex; justify-content: space-between; align-items: flex-end;
+  display: flex; justify-content: space-between; align-items: last baseline;
   font-size: 16px; line-height: 0.7; white-space: nowrap;
-  padding-bottom: 1px; border-bottom: 1px solid var(--hyper);
+  padding: 2px 0 4px;
 }
 .alacarte__head strong { font-family: var(--font-heavy); font-weight: 900; letter-spacing: -0.02em; }
 .alacarte__head .price { color: var(--hyper); gap: 2px; }
@@ -585,8 +588,7 @@ main { max-width: var(--page-max); margin: 0 auto; }
   .coffee__table { width: calc(100% - 32px); margin-top: 32px; }
   .coffee__table th { width: 80px; font-size: 14px; padding-bottom: 20px; }
   .coffee__table td { padding-bottom: 46px; }
-  .coffee__item::before { top: 13px; width: calc(100vw - 32px); }
-  .coffee__name { font-size: 20px; line-height: 0.7; padding-top: 1px; }
+  .coffee__name { font-size: 20px; line-height: 0.7; }
   .coffee__desc { font-size: 14px; margin-top: 14px; }
   .coffee__cell .price { font-size: 20px; }
   .coffee__cell .pill { margin-top: 10px; }
